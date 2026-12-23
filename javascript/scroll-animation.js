@@ -27,11 +27,19 @@ function initScrollAnimations() {
         scrollObserver.observe(aboutDetails);
     }
     
-    const aboutText = document.querySelector('.about-text');
-    if (aboutText) {
-        aboutText.classList.add('scroll-animate-left');
-        scrollObserver.observe(aboutText);
+    const aboutTitle = document.querySelector('.about h2');
+    if (aboutTitle) {
+        aboutTitle.classList.add('scroll-animate');
+        aboutTitle.style.transitionDelay = '0.1s';
+        scrollObserver.observe(aboutTitle);
     }
+
+    const aboutParagraphs = document.querySelectorAll('.about-text > p');
+    aboutParagraphs.forEach((paragraph, index) => {
+        paragraph.classList.add('scroll-animate');
+        paragraph.style.transitionDelay = `${0.4 + index * 0.3}s`;
+        scrollObserver.observe(paragraph);
+    });
     
     const heroText = document.querySelector('.hero-text');
     if (heroText) {

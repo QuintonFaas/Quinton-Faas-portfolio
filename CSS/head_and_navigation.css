@@ -264,24 +264,16 @@
             border-radius: 50%;
         }
 
-        .theme-swatch[data-theme-swatch="light"] {
-            background: linear-gradient(135deg, #f9f9f9 50%, #3498db 50%);
+        .theme-swatch[data-theme-swatch="black"] {
+            background: linear-gradient(135deg, #050505 50%, #d4d4d4 50%);
         }
 
-        .theme-swatch[data-theme-swatch="dark"] {
-            background: linear-gradient(135deg, #111820 50%, #5dade2 50%);
+        .theme-swatch[data-theme-swatch="purple"] {
+            background: linear-gradient(135deg, #10091b 50%, #c084fc 50%);
         }
 
-        .theme-swatch[data-theme-swatch="gray"] {
-            background: linear-gradient(135deg, #e6e9ec 50%, #68727a 50%);
-        }
-
-        .theme-swatch[data-theme-swatch="ocean"] {
-            background: linear-gradient(135deg, #f5fbfd 50%, #1e88a8 50%);
-        }
-
-        .theme-swatch[data-theme-swatch="forest"] {
-            background: linear-gradient(135deg, #f6f8f5 50%, #3d8b63 50%);
+        .theme-swatch[data-theme-swatch="eye-protection"] {
+            background: linear-gradient(135deg, #f3ead7 50%, #9a6b32 50%);
         }
 
         .hero-logo {

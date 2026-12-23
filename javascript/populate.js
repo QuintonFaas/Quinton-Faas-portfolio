@@ -3,16 +3,21 @@
       );
       experienceData.forEach((exp, index) => {
         const timelineItem = document.createElement("div");
-        timelineItem.className = `timeline-item ${index % 2 === 0 ? "left" : "right"}`;
+        timelineItem.className = `timeline-item ${index % 2 === 0 ? "left" : "right"}${exp.current ? " current-role" : ""}`;
         timelineItem.innerHTML = `
                 <div class="timeline-icon">
                     <i class="fas fa-briefcase"></i>
                 </div>
                 <div class="timeline-content">
-                    <div class="timeline-date">${exp.date}</div>
+                    <div class="timeline-meta">
+                        <div class="timeline-date">${exp.date}</div>
+                        ${exp.current ? '<span class="timeline-status">Current role</span>' : ""}
+                    </div>
                     <h3>${exp.title}</h3>
                     <h4>${exp.company}</h4>
-                    <p>${exp.description}</p>
+                    <ul class="timeline-responsibilities">
+                        ${exp.responsibilities.map((responsibility) => `<li>${responsibility}</li>`).join("")}
+                    </ul>
                 </div>
             `;
         experienceTimeline.appendChild(timelineItem);

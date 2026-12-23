@@ -24,7 +24,10 @@
 
       const applyTheme = (theme) => {
         document.body.dataset.theme = theme;
-        document.body.classList.toggle("dark-mode", theme === "dark");
+        document.body.classList.toggle(
+          "dark-mode",
+          theme === "black" || theme === "purple"
+        );
         themeOptions.forEach((option) => {
           option.setAttribute(
             "aria-pressed",
@@ -35,7 +38,13 @@
       };
 
       const savedTheme = localStorage.getItem("portfolio-theme");
-      applyTheme(availableThemes.has(savedTheme) ? savedTheme : "light");
+      const restoredTheme =
+        savedTheme === "dark"
+          ? "purple"
+          : availableThemes.has(savedTheme)
+            ? savedTheme
+            : "black";
+      applyTheme(restoredTheme);
 
       themePicker.addEventListener("pointerenter", (event) => {
         if (event.pointerType !== "touch") {

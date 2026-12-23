@@ -19,6 +19,11 @@
   max-width: 65ch;
 }
 
+.about h2.scroll-animate,
+.about-text > p.scroll-animate {
+  transition-duration: 1.2s;
+}
+
 .about-slideshow {
   width: min(100%, 420px);
   min-width: 0;
@@ -206,6 +211,13 @@
   .about-slide,
   .about-slideshow-arrow,
   .about-slideshow-dots button {
+    transition: none;
+  }
+
+  .about h2.scroll-animate,
+  .about-text > p.scroll-animate {
+    opacity: 1;
+    transform: none;
     transition: none;
   }
 }

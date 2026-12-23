@@ -83,6 +83,44 @@
             margin-bottom: 5px;
         }
 
+        .timeline-meta {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        #experience .timeline-meta .timeline-date {
+            margin-bottom: 0;
+        }
+
+        .timeline-status {
+            display: inline-flex;
+            align-items: center;
+            padding: 3px 9px;
+            border-radius: 999px;
+            background: var(--secondary-color);
+            color: var(--light-color);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .timeline-responsibilities {
+            display: grid;
+            gap: 8px;
+            margin: 0;
+            padding-left: 1.15rem;
+            color: var(--muted-text-color);
+            line-height: 1.55;
+        }
+
+        .timeline-responsibilities li::marker {
+            color: var(--secondary-color);
+        }
+
         .timeline-icon {
             position: absolute;
             width: 40px;
@@ -92,7 +130,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            color: white;
+            color: var(--light-color);
             top: 10px;
             right: -20px;
             z-index: 10;
@@ -130,6 +168,24 @@
             padding: 28px 24px 24px;
             border-top: 4px solid var(--secondary-color);
             transition: var(--transition);
+        }
+
+        #experience .timeline-content h3 {
+            margin-bottom: 6px;
+        }
+
+        #experience .timeline-content h4 {
+            margin-bottom: 16px;
+            color: var(--muted-text-color);
+            font-size: 1rem;
+        }
+
+        #experience .timeline-item.current-role .timeline-content {
+            border-top-color: var(--accent-color);
+        }
+
+        #experience .timeline-item.current-role .timeline-icon {
+            background-color: var(--accent-color);
         }
 
         #experience .timeline-content:hover {
