@@ -7,6 +7,7 @@ const initializePortfolioPage = async () => {
     "javascript/cv.js",
     "javascript/populate.js",
     "javascript/scroll-animation.js",
+    "javascript/about-slideshow.js",
   ];
 
   const loadInclude = async (include) => {

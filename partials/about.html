@@ -23,6 +23,61 @@
           Download My CV
         </a>
       </div>
+
+      <div
+        class="about-slideshow"
+        data-about-slideshow
+        role="region"
+        aria-roledescription="carousel"
+        aria-label="Photos from Quinton's journey"
+      >
+        <div class="about-slideshow-frame">
+          <figure class="about-slide about-slide--code is-active" aria-hidden="false">
+            <img
+              src="assets/About%20Me/code.png"
+              alt="A screenshot of a software project in Visual Studio Code"
+            />
+            <figcaption>Building and refining software projects</figcaption>
+          </figure>
+          <figure class="about-slide" aria-hidden="true">
+            <img
+              src="assets/About%20Me/Easter%20egg.jpg"
+              alt="A thank-you note and Easter egg from students"
+            />
+            <figcaption>A thoughtful appreciation from students</figcaption>
+          </figure>
+          <figure class="about-slide" aria-hidden="true">
+            <img
+              src="assets/About%20Me/Guest%20speaker.jpg"
+              alt="Quinton at a guest speaker event"
+            />
+            <figcaption>Sharing knowledge and celebrating student success</figcaption>
+          </figure>
+        </div>
+        <div class="about-slideshow-controls">
+          <button
+            class="about-slideshow-arrow"
+            type="button"
+            data-slide-previous
+            aria-label="Show previous photo"
+          >
+            <i class="fas fa-chevron-left" aria-hidden="true"></i>
+          </button>
+          <div class="about-slideshow-dots" role="group" aria-label="Choose a photo">
+            <button type="button" class="is-active" data-slide-to="0" aria-label="Show photo 1" aria-pressed="true"></button>
+            <button type="button" data-slide-to="1" aria-label="Show photo 2" aria-pressed="false"></button>
+            <button type="button" data-slide-to="2" aria-label="Show photo 3" aria-pressed="false"></button>
+          </div>
+          <button
+            class="about-slideshow-arrow"
+            type="button"
+            data-slide-next
+            aria-label="Show next photo"
+          >
+            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
     </div>
   </div>
 </section>
