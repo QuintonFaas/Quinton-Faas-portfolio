@@ -9,6 +9,7 @@
 
       const themeToggle = document.getElementById("theme-toggle");
       const themeIcon = themeToggle.querySelector("i");
+      const profilePhoto = document.querySelector(".profile-photo");
 
       const updateThemeToggle = (darkModeEnabled) => {
         themeToggle.setAttribute("aria-pressed", darkModeEnabled);
@@ -19,6 +20,9 @@
         themeIcon.className = darkModeEnabled
           ? "fas fa-sun"
           : "fas fa-moon";
+        profilePhoto.src = darkModeEnabled
+          ? profilePhoto.dataset.darkSrc
+          : profilePhoto.dataset.lightSrc;
       };
 
       const savedTheme = localStorage.getItem("portfolio-theme");
