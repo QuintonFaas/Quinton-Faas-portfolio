@@ -61,11 +61,6 @@ function initScrollAnimations() {
         scrollObserver.observe(item);
     });
 
-    const serviceCards = document.querySelectorAll('.service-card');
-    serviceCards.forEach(card => {
-        scrollObserver.observe(card);
-    });
-    
     const chatbotSection = document.querySelector('.chatbot-section');
     if (chatbotSection) {
         chatbotSection.classList.add('scroll-animate');
