@@ -18,8 +18,8 @@ const portfolioAnswers = [
 		answer: "You can find Quinton's education history in the Education section of this portfolio.",
 	},
 	{
-		keywords: ["contact", "email", "phone", "reach"],
-		answer: "You can contact Quinton at quintonmadiba007@gmail.com or 0720191906. His Contact section also includes his location and languages.",
+		keywords: ["contact", "email", "reach"],
+		answer: "You can contact Quinton by email at quintonmadiba007@gmail.com. His Contact section also includes his location and languages.",
 	},
 	{
 		keywords: ["lecturer", "teaching", "student", "mentoring"],
@@ -27,14 +27,39 @@ const portfolioAnswers = [
 	},
 ];
 
+const privatePhoneRequest = (question) => {
+	const normalizedQuestion = question.toLowerCase();
+	return (
+		["phone", "mobile", "cell", "telephone", "call", "whatsapp", "digits"].some((keyword) =>
+			normalizedQuestion.includes(keyword),
+		) ||
+		normalizedQuestion.includes("number")
+	);
+};
+
+const redactPhoneNumbers = (answer) => {
+	const redactedAnswer = answer
+		.replace(/0720191906/g, "[phone number withheld]")
+		.replace(
+			/(?:\+?27|0)\s*(?:\(?\d{2}\)?[\s.-]*)?\d{3}[\s.-]*\d{4}\b/g,
+			"[phone number withheld]",
+		);
+
+	return redactedAnswer;
+};
+
 const getChatbotAnswer = (question) => {
 	const normalizedQuestion = question.toLowerCase();
+	if (privatePhoneRequest(normalizedQuestion)) {
+		return "I can't share Quinton's private phone number. You can use the email address or the Contact section instead.";
+	}
+
 	const matchedAnswer = portfolioAnswers.find((item) =>
 		item.keywords.some((keyword) => normalizedQuestion.includes(keyword)),
 	);
 
 	return matchedAnswer
-		? matchedAnswer.answer
+		? redactPhoneNumbers(matchedAnswer.answer)
 		: "I can answer questions about Quinton's experience, skills, education, teaching, or contact details.";
 };
 

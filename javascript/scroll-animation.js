@@ -86,11 +86,17 @@ function initScrollAnimations() {
     });
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+const startScrollAnimations = () => {
     setTimeout(() => {
         initScrollAnimations();
     }, 100);
-});
+};
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startScrollAnimations, { once: true });
+} else {
+    startScrollAnimations();
+}
 
 function refreshScrollAnimations() {
     scrollObserver.disconnect();
