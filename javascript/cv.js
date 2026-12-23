@@ -65,6 +65,7 @@
           date: "2025",
           title: "Postgraduate Diploma in Information Technology",
           institution: "Central University of Technology",
+          note: "70% Average",
         },
         {
           date: "2024",

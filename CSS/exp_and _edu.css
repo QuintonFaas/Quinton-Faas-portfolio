@@ -163,8 +163,14 @@
             text-align: left;
         }
 
+        #experience .timeline-item {
+            display: flex;
+            flex-direction: column;
+        }
+
         #experience .timeline-content {
-            min-height: 100%;
+            flex: 1;
+            min-height: 0;
             padding: 28px 24px 24px;
             border-top: 4px solid var(--secondary-color);
             transition: var(--transition);
