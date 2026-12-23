@@ -39,7 +39,6 @@ const privatePhoneRequest = (question) => {
 
 const redactPhoneNumbers = (answer) => {
 	const redactedAnswer = answer
-		.replace(/0720191906/g, "[phone number withheld]")
 		.replace(
 			/(?:\+?27|0)\s*(?:\(?\d{2}\)?[\s.-]*)?\d{3}[\s.-]*\d{4}\b/g,
 			"[phone number withheld]",
