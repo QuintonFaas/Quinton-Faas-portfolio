@@ -9,9 +9,38 @@
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
-      <i class="fas fa-moon" aria-hidden="true"></i>
-    </button>
+    <div class="theme-picker" id="theme-picker">
+      <button class="theme-picker-toggle" id="theme-picker-toggle" type="button" aria-label="Choose website theme" aria-expanded="false" aria-controls="theme-options">
+        <i class="fas fa-palette" aria-hidden="true"></i>
+      </button>
+      <div class="theme-options" id="theme-options" role="group" aria-label="Website themes">
+        <button class="theme-option" type="button" data-theme-choice="light" aria-pressed="false">
+          <span class="theme-swatch" data-theme-swatch="light" aria-hidden="true"></span>
+          <span>Light</span>
+          <i class="fas fa-check" aria-hidden="true"></i>
+        </button>
+        <button class="theme-option" type="button" data-theme-choice="dark" aria-pressed="false">
+          <span class="theme-swatch" data-theme-swatch="dark" aria-hidden="true"></span>
+          <span>Dark</span>
+          <i class="fas fa-check" aria-hidden="true"></i>
+        </button>
+        <button class="theme-option" type="button" data-theme-choice="gray" aria-pressed="false">
+          <span class="theme-swatch" data-theme-swatch="gray" aria-hidden="true"></span>
+          <span>Grey</span>
+          <i class="fas fa-check" aria-hidden="true"></i>
+        </button>
+        <button class="theme-option" type="button" data-theme-choice="ocean" aria-pressed="false">
+          <span class="theme-swatch" data-theme-swatch="ocean" aria-hidden="true"></span>
+          <span>Ocean</span>
+          <i class="fas fa-check" aria-hidden="true"></i>
+        </button>
+        <button class="theme-option" type="button" data-theme-choice="forest" aria-pressed="false">
+          <span class="theme-swatch" data-theme-swatch="forest" aria-hidden="true"></span>
+          <span>Forest</span>
+          <i class="fas fa-check" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
     <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Expand navigation" aria-controls="nav-links" aria-expanded="false">
       <i class="fas fa-window-maximize" aria-hidden="true"></i>
     </button>

@@ -49,7 +49,7 @@
 .chatbot-container {
     max-width: 800px;
     margin: 0 auto;
-    background: var(--light-color);
+    background: var(--surface-color);
     border-radius: 15px;
     box-shadow: var(--shadow);
     overflow: hidden;
@@ -59,7 +59,7 @@
     height: 400px;
     overflow-y: auto;
     padding: 20px;
-    background: var(--light-color);
+    background: var(--surface-color);
 }
 
 .chatbot-message {
@@ -95,7 +95,7 @@
 }
 
 .chatbot-message.bot .message-content {
-    background: white;
+    background: var(--surface-color);
     color: var(--dark-color);
     box-shadow: var(--shadow);
 }
@@ -113,7 +113,7 @@
 .chatbot-input-container {
     display: flex;
     padding: 20px;
-    background: white;
+    background: var(--surface-color);
     border-top: 1px solid var(--gray-color);
 }
 
@@ -122,6 +122,8 @@
     padding: 12px 15px;
     border: 2px solid var(--gray-color);
     border-radius: 25px;
+    background: var(--page-background);
+    color: var(--body-text-color);
     font-size: 1rem;
     outline: none;
     transition: var(--transition);
@@ -129,7 +131,7 @@
 
 .chatbot-input:focus {
     border-color: var(--secondary-color);
-    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+    box-shadow: var(--shadow);
 }
 
 .chatbot-send-btn {
@@ -148,7 +150,7 @@
 
 .chatbot-send-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+    box-shadow: var(--shadow);
 }
 
 .chatbot-send-btn:active {
@@ -209,15 +211,15 @@
 
 .btn:hover {
     transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(52, 152, 219, 0.3);
+    box-shadow: var(--shadow);
 }
 
 .btn-secondary {
-    background: linear-gradient(135deg, var(--accent-color) 0%, #c0392b 100%);
+    background: linear-gradient(135deg, var(--accent-color) 0%, var(--primary-color) 100%);
 }
 
 .btn-secondary:hover {
-    box-shadow: 0 8px 20px rgba(231, 76, 60, 0.3);
+    box-shadow: var(--shadow);
 }
 
 

@@ -1,5 +1,5 @@
   .skills {
-            background-color: white;
+            background-color: var(--surface-color);
         }
 
         .skills-container {
@@ -61,7 +61,7 @@
         }
 
         .skill-tag {
-            background-color: white;
+            background-color: var(--surface-color);
             animation: skillFloat var(--float-duration) ease-in-out infinite;
             padding: 6px 11px;
             border-radius: 20px;

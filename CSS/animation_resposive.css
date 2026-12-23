@@ -140,10 +140,15 @@
                 display: inline-flex;
             }
 
-            .theme-toggle {
+            .theme-picker {
                 position: absolute;
                 left: 20px;
                 margin-left: 0;
+            }
+
+            .theme-options {
+                right: auto;
+                left: 0;
             }
             
             h1 {

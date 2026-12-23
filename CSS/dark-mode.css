@@ -6,81 +6,104 @@ body.dark-mode {
     --dark-color: #dce7f2;
     --gray-color: #344251;
     --shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
-    color: #e8eef5;
-    background-color: #111820;
+    --page-background: #111820;
+    --surface-color: #202d3a;
+    --muted-surface-color: #1a2430;
+    --body-text-color: #e8eef5;
+    --muted-text-color: #c3cfdb;
+    --footer-background: #111820;
+    --nav-background-color: rgba(17, 24, 32, 0.95);
+    --nav-scrolled-background-color: rgba(17, 24, 32, 0.78);
+    color-scheme: dark;
+    color: var(--body-text-color);
+    background-color: var(--page-background);
     cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1-4 7z' fill='%23ffffff' stroke='%23111820' stroke-width='1.5'/%3E%3C/svg%3E") 3 2, auto;
 }
 
-body.dark-mode header {
-    --nav-surface-color: rgba(17, 24, 32, 0.95);
+body[data-theme="gray"] {
+    --primary-color: #454b52;
+    --secondary-color: #68727a;
+    --accent-color: #879199;
+    --light-color: #f2f4f5;
+    --dark-color: #383e44;
+    --gray-color: #d6dbe0;
+    --shadow: 0 5px 15px rgba(49, 56, 62, 0.12);
+    --page-background: #e6e9ec;
+    --surface-color: #f7f8f9;
+    --muted-surface-color: #dce1e5;
+    --body-text-color: #343a40;
+    --muted-text-color: #555e65;
+    --footer-background: #343a40;
+    --nav-background-color: rgba(247, 248, 249, 0.95);
+    --nav-scrolled-background-color: rgba(247, 248, 249, 0.84);
 }
 
-body.dark-mode header.scrolled {
-    --nav-surface-color: rgba(17, 24, 32, 0.78);
+body[data-theme="ocean"] {
+    --primary-color: #17445c;
+    --secondary-color: #1e88a8;
+    --accent-color: #dc8550;
+    --light-color: #f5fbfd;
+    --dark-color: #133b52;
+    --gray-color: #dbeaf0;
+    --shadow: 0 5px 15px rgba(23, 68, 92, 0.12);
+    --page-background: #f5fbfd;
+    --surface-color: #ffffff;
+    --muted-surface-color: #e6f1f5;
+    --body-text-color: #263d49;
+    --muted-text-color: #526771;
+    --footer-background: #123849;
+    --nav-background-color: rgba(245, 251, 253, 0.95);
+    --nav-scrolled-background-color: rgba(245, 251, 253, 0.84);
+}
+
+body[data-theme="forest"] {
+    --primary-color: #254b3b;
+    --secondary-color: #3d8b63;
+    --accent-color: #c17a3b;
+    --light-color: #f6f8f5;
+    --dark-color: #203f33;
+    --gray-color: #e2ebe3;
+    --shadow: 0 5px 15px rgba(37, 75, 59, 0.12);
+    --page-background: #f6f8f5;
+    --surface-color: #ffffff;
+    --muted-surface-color: #e8eee8;
+    --body-text-color: #303d35;
+    --muted-text-color: #526158;
+    --footer-background: #1c3328;
+    --nav-background-color: rgba(246, 248, 245, 0.95);
+    --nav-scrolled-background-color: rgba(246, 248, 245, 0.84);
 }
 
 body.dark-mode .hero,
 body.dark-mode .about,
 body.dark-mode .skills {
-    background: #111820;
+    background: var(--page-background);
 }
 
 body.dark-mode .contact,
 body.dark-mode .experience,
 body.dark-mode .education {
-    background-color: #1a2430;
+    background-color: var(--muted-surface-color);
 }
 
-body.dark-mode p {
-    color: #c3cfdb;
-}
-
-body.dark-mode .contact-item,
-body.dark-mode .timeline-content,
-body.dark-mode .timeline-item:nth-child(odd) .timeline-content:after,
-body.dark-mode .timeline-item:nth-child(even) .timeline-content:after,
-body.dark-mode .skill-tag {
-    background-color: #202d3a;
-    color: #e8eef5;
+body.dark-mode p,
+body.dark-mode .timeline-content p,
+body.dark-mode .contact-item p,
+body.dark-mode .about-text p {
+    color: var(--muted-text-color);
 }
 
 body.dark-mode .nav-links {
     background-color: transparent;
 }
 
-body.dark-mode .chatbot-container,
-body.dark-mode .chatbot-messages,
-body.dark-mode .chatbot-input-container,
-body.dark-mode .chatbot-message.bot .message-content {
-    background: #202d3a;
-}
-
-body.dark-mode .chatbot-message.bot .message-content,
-body.dark-mode .chatbot-input {
-    color: #e8eef5;
-}
-
-body.dark-mode .chatbot-input {
-    background-color: #111820;
-}
-
 body.dark-mode .chatbot-input::placeholder {
     color: #9eacba;
 }
 
-body.dark-mode .theme-toggle {
-    color: var(--primary-color);
-}
-
-body.dark-mode .timeline-content p,
-body.dark-mode .contact-item p,
-body.dark-mode .about-text p {
-    color: #c3cfdb;
-}
-
 body.dark-mode .skill-tag:hover {
     background-color: var(--secondary-color);
-    color: #111820;
+    color: var(--page-background);
 }
 
 body.dark-mode .profile-photo {

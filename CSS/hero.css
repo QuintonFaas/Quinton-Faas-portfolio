@@ -1,5 +1,5 @@
 .hero {
-    background: white;
+    background: var(--surface-color);
     padding-top: 150px;
     padding-bottom: 100px;
     position: relative;

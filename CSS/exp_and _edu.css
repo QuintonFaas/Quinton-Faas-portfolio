@@ -47,7 +47,7 @@
 
         .timeline-content {
             padding: 20px;
-            background-color: white;
+            background-color: var(--surface-color);
             border-radius: 16px;
             box-shadow: var(--shadow);
             position: relative;
@@ -58,7 +58,7 @@
             position: absolute;
             width: 20px;
             height: 20px;
-            background-color: white;
+            background-color: var(--surface-color);
             transform: rotate(45deg);
             top: 20px;
             right: -10px;
@@ -70,7 +70,7 @@
             position: absolute;
             width: 20px;
             height: 20px;
-            background-color: white;
+            background-color: var(--surface-color);
             transform: rotate(45deg);
             top: 20px;
             left: -10px;
