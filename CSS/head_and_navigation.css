@@ -130,13 +130,21 @@
             animation: nav-link-color-flow 2.5s linear infinite;
         }
 
-        .mobile-menu-btn {
+        .mobile-menu-btn,
+        .mobile-menu-close-btn {
             display: none;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            padding: 0;
             background: none;
-            border: none;
-            font-size: 1.5rem;
+            border: 1px solid var(--secondary-color);
+            border-radius: 50%;
+            font-size: 0.8rem;
             color: var(--primary-color);
             cursor: pointer;
+            transition: var(--transition);
         }
 
         .theme-toggle {
@@ -187,18 +195,23 @@
                 display: inline-flex;
                 align-items: center;
                 justify-content: center;
-                width: 38px;
-                height: 38px;
-                padding: 0;
                 position: static;
-                border-radius: 50%;
+                flex: 0 0 36px;
                 background: var(--primary-color);
                 color: var(--light-color);
-                font-size: 1rem;
+                font-size: 0.8rem;
             }
 
-            header.scrolled:hover,
-            header.scrolled:focus-within,
+            header.scrolled .mobile-menu-close-btn {
+                position: static;
+                flex: 0 0 36px;
+                background: var(--primary-color);
+                color: var(--light-color);
+                font-size: 0.8rem;
+            }
+
+            header.scrolled:hover:not(.menu-dismissed),
+            header.scrolled:focus-within:not(.menu-dismissed),
             header.scrolled.menu-open {
                 width: min(775px, calc(100vw - 32px));
                 height: 61px;
@@ -206,24 +219,30 @@
                 border-radius: 18px;
             }
 
-            header.scrolled:hover .header-content,
-            header.scrolled:focus-within .header-content,
+            header.scrolled:hover:not(.menu-dismissed) .header-content,
+            header.scrolled:focus-within:not(.menu-dismissed) .header-content,
             header.scrolled.menu-open .header-content {
                 width: auto;
                 height: auto;
-                gap: clamp(12px, 2vw, 24px);
+                gap: clamp(8px, 1vw, 14px);
             }
 
-            header.scrolled:hover .nav-links,
-            header.scrolled:focus-within .nav-links,
+            header.scrolled:hover:not(.menu-dismissed) .nav-links,
+            header.scrolled:focus-within:not(.menu-dismissed) .nav-links,
             header.scrolled.menu-open .nav-links {
                 display: flex;
-                gap: clamp(10px, 2vw, 24px);
+                gap: clamp(8px, 1vw, 14px);
             }
 
-            header.scrolled:hover .theme-toggle,
-            header.scrolled:focus-within .theme-toggle,
+            header.scrolled:hover:not(.menu-dismissed) .theme-toggle,
+            header.scrolled:focus-within:not(.menu-dismissed) .theme-toggle,
             header.scrolled.menu-open .theme-toggle {
+                display: inline-flex;
+            }
+
+            header.scrolled:hover:not(.menu-dismissed) .mobile-menu-close-btn,
+            header.scrolled:focus-within:not(.menu-dismissed) .mobile-menu-close-btn,
+            header.scrolled.menu-open .mobile-menu-close-btn {
                 display: inline-flex;
             }
         }

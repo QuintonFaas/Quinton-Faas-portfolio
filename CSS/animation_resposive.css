@@ -125,9 +125,19 @@
             }
             
             .mobile-menu-btn {
-                display: block;
+                display: inline-flex;
                 position: absolute;
                 right: 20px;
+            }
+
+            .mobile-menu-close-btn {
+                display: none;
+                position: absolute;
+                right: 64px;
+            }
+
+            header.menu-open .mobile-menu-close-btn {
+                display: inline-flex;
             }
 
             .theme-toggle {
