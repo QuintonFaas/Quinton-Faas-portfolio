@@ -147,6 +147,15 @@
             transition: var(--transition);
         }
 
+        .mobile-menu-btn[aria-expanded="true"] {
+            background: var(--primary-color);
+            color: var(--light-color);
+            border-color: var(--accent-color);
+            outline: 2px solid var(--accent-color);
+            outline-offset: 2px;
+            transform: scale(1.08);
+        }
+
         .theme-toggle {
             display: inline-flex;
             align-items: center;
