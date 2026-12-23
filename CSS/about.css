@@ -1,21 +1,28 @@
 .about {
   background-color: white;
+  padding-block: clamp(56px, 7vw, 80px);
+}
+
+.about h2 {
+  margin-bottom: clamp(24px, 3vw, 36px);
 }
 
 .about-content {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
-  align-items: center;
-  gap: clamp(24px, 5vw, 56px);
+  align-items: start;
+  gap: clamp(24px, 4vw, 48px);
 }
 
 .about-text {
   min-width: 0;
+  max-width: 65ch;
 }
 
 .about-slideshow {
-  width: 100%;
+  width: min(100%, 420px);
   min-width: 0;
+  justify-self: center;
   padding: 3px;
   border-radius: 30px;
   background: var(--gray-color);
@@ -184,14 +191,14 @@
   margin-bottom: 5px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 880px) {
   .about-content {
     grid-template-columns: 1fr;
+    gap: 32px;
   }
 
   .about-slideshow {
     width: min(100%, 430px);
-    justify-self: center;
   }
 }
 
