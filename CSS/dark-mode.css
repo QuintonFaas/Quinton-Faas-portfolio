@@ -12,11 +12,11 @@ body.dark-mode {
 }
 
 body.dark-mode header {
-    background-color: rgba(17, 24, 32, 0.95);
+    --nav-surface-color: rgba(17, 24, 32, 0.95);
 }
 
 body.dark-mode header.scrolled {
-    background-color: rgba(17, 24, 32, 0.78);
+    --nav-surface-color: rgba(17, 24, 32, 0.78);
 }
 
 body.dark-mode .hero,

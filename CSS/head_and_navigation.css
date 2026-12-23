@@ -1,5 +1,34 @@
+@property --nav-gradient-angle {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+}
+
+@keyframes nav-border-rotation {
+    to {
+        --nav-gradient-angle: 360deg;
+    }
+}
+
+@keyframes nav-link-color-flow {
+    to {
+        background-position: 100% 50%;
+    }
+}
+
      header {
-            background-color: rgba(255, 255, 255, 0.95);
+            --nav-surface-color: rgba(255, 255, 255, 0.95);
+            --nav-gradient-angle: 0deg;
+            background:
+                linear-gradient(var(--nav-surface-color), var(--nav-surface-color)) padding-box,
+                conic-gradient(
+                    from var(--nav-gradient-angle),
+                    var(--secondary-color),
+                    var(--accent-color),
+                    var(--primary-color),
+                    var(--secondary-color)
+                ) border-box;
+            border: 2px solid transparent;
             box-shadow: var(--shadow);
             position: fixed;
             top: 0;
@@ -10,10 +39,11 @@
             border-radius: 18px;
             transform: translateX(-50%);
             transition: var(--transition);
+            animation: nav-border-rotation 8s linear infinite;
         }
 
         header.scrolled {
-            background-color: rgba(255, 255, 255, 0.58);
+            --nav-surface-color: rgba(255, 255, 255, 0.58);
             backdrop-filter: blur(8px);
             -webkit-backdrop-filter: blur(8px);
             padding: 10px 0;
@@ -57,7 +87,18 @@
             font-weight: 500;
             position: relative;
             padding: 5px 0;
-            transition: var(--transition);
+            background-image: linear-gradient(
+                90deg,
+                var(--secondary-color),
+                var(--accent-color),
+                var(--primary-color),
+                var(--secondary-color)
+            );
+            background-size: 300% 100%;
+            background-position: 0% 50%;
+            background-clip: text;
+            -webkit-background-clip: text;
+            transition: color 0.3s ease;
         }
 
         .nav-links a:after {
@@ -65,18 +106,28 @@
             position: absolute;
             width: 0;
             height: 2px;
-            background: var(--secondary-color);
+            background-image: linear-gradient(
+                90deg,
+                var(--secondary-color),
+                var(--accent-color),
+                var(--primary-color),
+                var(--secondary-color)
+            );
+            background-size: 300% 100%;
             bottom: 0;
             left: 0;
-            transition: var(--transition);
+            transition: width 0.3s ease;
         }
 
         .nav-links a:hover:after {
             width: 100%;
+            animation: nav-link-color-flow 2.5s linear infinite;
         }
 
         .nav-links a:hover {
-            color: var(--secondary-color);
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+            animation: nav-link-color-flow 2.5s linear infinite;
         }
 
         .mobile-menu-btn {
@@ -110,4 +161,15 @@
 
         .hero-logo {
             margin-bottom: 20px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            header {
+                animation: none;
+            }
+
+            .nav-links a:hover,
+            .nav-links a:hover:after {
+                animation: none;
+            }
         }
