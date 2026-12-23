@@ -59,7 +59,7 @@ body.dark-mode .skill-tag {
 }
 
 body.dark-mode .nav-links {
-    background-color: #111820;
+    background-color: transparent;
 }
 
 body.dark-mode .chatbot-container,
